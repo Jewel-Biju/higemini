@@ -1,69 +1,34 @@
-# higemini
+# CalculatorJS
 
-A simple yet powerful calculator app designed for quick and efficient mathematical calculations.
+This project is a calculator that performs various mathematical operations.
 
 ## Features
 
-- ➕ Basic arithmetic operations (addition, subtraction, multiplication, division)
-- 🔢 Support for decimal numbers
-- 🎯 Clear and intuitive user interface
-- ⚡ Fast computation
-- 📱 Responsive design
-- 🧮 Advanced mathematical functions
+- Addition
+- Subtraction
+- Multiplication
+- Division
 
 ## Installation
 
-### Prerequisites
-- Git
-- Node.js 12+ (JavaScript-based)
+To install the project, clone the repository using:
 
-### Steps
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/Jewel-Biju/higemini.git
-cd higemini
-```
-
-2. Install dependencies:
-```bash
-
-# For Node.js
-npm install
-```
-
-3. Run the application:
-```bash
-
-# For Node.js
-npm start
+git clone https://github.com/Jewel-Biju/calculatorjs.git
 ```
 
 ## Usage
 
-### Basic Operations
-```
-Enter two numbers and select an operation:
-- Addition: +
-- Subtraction: -
-- Multiplication: *
-- Division: /
+To use the calculator, simply run the following command:
+
+```bash
+node calculator.js
 ```
 
-### Example
-```
-10 + 5 = 15
-20 * 4 = 80
-100 / 2 = 50
-```
+## Contributing
 
-## Technologies
+Feel free to submit pull requests for improvements or bug fixes.
 
-- **Language**: JavaScript 
-- **Framework**: Flask / React 
-- **Frontend**: HTML, CSS
-- **Backend**: Node.js 
+## License
 
-
-**Questions or Issues?**  
-Feel free to open an issue on GitHub or reach out to the maintainers!
+This project is licensed under the MIT License.
