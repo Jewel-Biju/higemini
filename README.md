@@ -15,7 +15,7 @@ A simple yet powerful calculator app designed for quick and efficient mathematic
 
 ### Prerequisites
 - Git
-- Python 3.7+ (if Python-based) or Node.js 12+ (if JavaScript-based)
+- Node.js 12+ (JavaScript-based)
 
 ### Steps
 
@@ -27,8 +27,6 @@ cd higemini
 
 2. Install dependencies:
 ```bash
-# For Python
-pip install -r requirements.txt
 
 # For Node.js
 npm install
@@ -36,8 +34,6 @@ npm install
 
 3. Run the application:
 ```bash
-# For Python
-python app.py
 
 # For Node.js
 npm start
@@ -63,22 +59,11 @@ Enter two numbers and select an operation:
 
 ## Technologies
 
-- **Language**: Python / JavaScript (update as per your project)
-- **Framework**: Flask / React (update as per your project)
+- **Language**: JavaScript 
+- **Framework**: Flask / React 
 - **Frontend**: HTML, CSS
-- **Backend**: Python / Node.js (update as per your project)
+- **Backend**: Node.js 
 
-## Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-Please ensure your code follows the project's coding standards and includes appropriate tests.
 
 ## License
 
