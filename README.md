@@ -65,11 +65,5 @@ Enter two numbers and select an operation:
 - **Backend**: Node.js 
 
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 **Questions or Issues?**  
 Feel free to open an issue on GitHub or reach out to the maintainers!
