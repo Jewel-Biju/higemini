@@ -64,7 +64,7 @@ Enter two numbers and select an operation:
 ## Technologies
 
 - **Language**: JavaScript 
-- **Framework**: Flask 
+- **Framework**: React
 - **Frontend**: HTML, CSS
 - **Backend**: Node.js 
 
