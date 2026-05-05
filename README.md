@@ -15,7 +15,7 @@ A simple yet powerful calculator app designed for quick and efficient mathematic
 
 ### Prerequisites
 - Git
-- Python 3.7+ (if Python-based) or Node.js 12+ (if JavaScript-based)
+- Node.js 12+ (JavaScript-based)
 
 ### Steps
 
