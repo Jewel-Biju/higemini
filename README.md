@@ -63,10 +63,10 @@ Enter two numbers and select an operation:
 
 ## Technologies
 
-- **Language**: Python / JavaScript (update as per your project)
-- **Framework**: Flask / React (update as per your project)
+- **Language**: JavaScript 
+- **Framework**: Flask 
 - **Frontend**: HTML, CSS
-- **Backend**: Python / Node.js (update as per your project)
+- **Backend**: Node.js 
 
 ## Contributing
 
